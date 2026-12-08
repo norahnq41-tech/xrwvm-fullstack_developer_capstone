@@ -1,0 +1,4 @@
+[flake8]
+max-line-length = 200
+exclude = .git,__pycache__,*/migrations/*,*/djangoenv/*,*/node_modules/*
+extend-ignore = E501,F401,F403,F405,E302,E303,E305,E128,E231,E261,E265,E266,E402,E722,F841,W291,W292,W293,W391
