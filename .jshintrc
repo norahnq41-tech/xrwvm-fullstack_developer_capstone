@@ -1,0 +1,6 @@
+xrwvm-fullstack_developer_capstone/
+├── .flake8        ← هنا
+├── .jshintrc      ← هنا
+├── .github/workflows/main.yml
+├── README.md
+└── server/
